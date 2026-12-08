@@ -9,7 +9,7 @@ import lombok.Getter;
 public class BusinessException extends RuntimeException {
 
     private static final long serialVersionUID = 1L;
-
+ 
     /** 业务错误码。 */
     private final ResultCode code;
 
