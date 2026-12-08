@@ -1,0 +1,13 @@
+# 本地开发 profile：由应用执行建表与种子脚本，并打印 SQL 便于调试
+spring:
+  sql:
+    init:
+      mode: always
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+logging:
+  level:
+    com.example.ecommerce: debug

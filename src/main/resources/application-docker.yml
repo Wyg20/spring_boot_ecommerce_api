@@ -1,0 +1,18 @@
+# 容器 profile：数据库由 MySQL 容器挂载脚本初始化，应用不再执行 SQL，关闭 SQL 日志
+spring:
+  sql:
+    init:
+      mode: never
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
