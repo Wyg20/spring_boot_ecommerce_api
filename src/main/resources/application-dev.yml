@@ -1,5 +1,9 @@
 # 本地开发 profile：由应用执行建表与种子脚本，并打印 SQL 便于调试
 spring:
+  datasource:
+    # 本地 MySQL 可用账号（application.yml 默认 root/root 在本机认证失败）
+    username: ${SPRING_DATASOURCE_USERNAME:Andy}
+    password: ${SPRING_DATASOURCE_PASSWORD:}
   sql:
     init:
       mode: always
