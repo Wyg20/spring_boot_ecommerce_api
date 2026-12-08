@@ -2,7 +2,7 @@
 spring:
   datasource:
     # 本地 MySQL 可用账号（application.yml 默认 root/root 在本机认证失败）
-    username: ${SPRING_DATASOURCE_USERNAME:Andy}
+    username: ${SPRING_DATASOURCE_USERNAME:}
     password: ${SPRING_DATASOURCE_PASSWORD:}
   sql:
     init:
